@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbitforge: Gravity Playground</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="hud">
+  <div id="brand">
+    <div id="game-title">ORBITFORGE</div>
+    <div id="game-sub">Gravity Playground</div>
+  </div>
+  <div id="toolbar" role="toolbar" aria-label="Tools">
+    <button class="tool active" data-tool="tether">1 Tether</button>
+    <button class="tool" data-tool="planet">2 Planet</button>
+    <button class="tool" data-tool="rocket">3 Rocket</button>
+    <button class="tool" data-tool="asteroid">4 Asteroid</button>
+    <button class="tool" data-tool="well">5 Well</button>
+    <button class="tool" data-tool="grab">6 Grab</button>
+    <button class="tool" data-tool="erase">7 Erase</button>
+  </div>
+  <div id="presets">
+    <span class="lbl">Scenes</span>
+    <button data-preset="orbital">Orbital System</button>
+    <button data-preset="slingshot">Slingshot Range</button>
+    <button data-preset="debris">Debris Field</button>
+    <button data-preset="station">Space Station</button>
+  </div>
+  <div id="challenges">
+    <span class="lbl">Challenges</span>
+    <button data-challenge="ace">Slingshot Ace</button>
+    <button data-challenge="truss">Truss Master</button>
+    <button data-challenge="demolition">Demolition</button>
+    <div id="challenge-status">Pick a challenge or just build freely.</div>
+    <div id="progress-wrap"><div id="progress-bar"></div></div>
+  </div>
+  <div id="stats">
+    <span id="count">Bodies 0</span>
+    <span id="fps">FPS 60</span>
+    <span id="tether-len">Tether 0px</span>
+  </div>
+  <div id="controls">
+    <button id="btn-pause">Pause</button>
+    <button id="btn-reset">Reset</button>
+    <button id="btn-sound">Sound On</button>
+  </div>
+  <div id="hint">Keys 1-7 pick a tool. Drag with Rocket to aim, release to launch.</div>
+</div>
+<div id="banner"></div>
+<div id="shot-title">ORBITFORGE<br><span>Gravity Playground</span></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

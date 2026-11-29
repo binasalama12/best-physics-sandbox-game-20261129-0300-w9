@@ -1,0 +1,24 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #050914; }
+body { font-family: "Segoe UI", Verdana, sans-serif; color: #dfe9f5; }
+#stage { position: fixed; inset: 0; display: block; cursor: crosshair; }
+#hud { position: fixed; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; padding: 8px 10px; pointer-events: none; }
+#hud > div { pointer-events: auto; background: rgba(10, 20, 38, 0.82); border: 1px solid rgba(168, 197, 232, 0.45); border-radius: 10px; padding: 7px 9px; backdrop-filter: blur(3px); }
+#brand { min-width: 148px; }
+#game-title { font-size: 20px; font-weight: 800; letter-spacing: 3px; color: #eef5ff; text-shadow: 0 0 12px rgba(150, 190, 255, 0.8); }
+#game-sub { font-size: 11px; letter-spacing: 2px; color: #a8c5e8; text-transform: uppercase; }
+button { background: #16283f; color: #dfe9f5; border: 1px solid #5b7ba3; border-radius: 7px; padding: 5px 8px; font-size: 12px; cursor: pointer; margin: 2px 1px; }
+button:hover { background: #24466b; }
+button.active { background: #cfe3ff; color: #0a1830; border-color: #ffffff; font-weight: 700; }
+.lbl { font-size: 11px; color: #a8c5e8; text-transform: uppercase; letter-spacing: 1px; margin-right: 4px; }
+#challenge-status { font-size: 12px; color: #ffd9a0; margin-top: 4px; max-width: 300px; }
+#progress-wrap { height: 7px; background: #0a1830; border-radius: 4px; margin-top: 4px; overflow: hidden; border: 1px solid #5b7ba3; }
+#progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, #ffb347, #ffe9b0); transition: width 0.2s; }
+#stats { display: flex; gap: 12px; font-size: 12px; align-items: center; }
+#hint { font-size: 11px; color: #a8c5e8; }
+#banner { position: fixed; top: 38%; left: 50%; transform: translate(-50%, -50%); font-size: 44px; font-weight: 800; letter-spacing: 2px; color: #fff3d6; text-shadow: 0 0 24px rgba(255, 170, 60, 0.9); opacity: 0; pointer-events: none; transition: opacity 0.4s; text-align: center; }
+#banner.show { opacity: 1; }
+#shot-title { position: fixed; top: 90px; left: 0; right: 0; text-align: center; font-size: 64px; font-weight: 900; letter-spacing: 8px; color: #eef5ff; text-shadow: 0 0 30px rgba(150, 190, 255, 0.9); display: none; pointer-events: none; line-height: 1.05; }
+#shot-title span { font-size: 24px; letter-spacing: 6px; color: #a8c5e8; }
+body.shot-cover #shot-title { display: block; }
+body.shot #hud #hint, body.shot #hud #challenges { display: none; }
